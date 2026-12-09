@@ -1,0 +1,20 @@
+# RAG 法律知识库问答系统 - 项目依赖
+# 核心依赖说明：
+# - langchain: RAG 编排框架，提供 Document、TextSplitter、Chain 等抽象
+# - langchain-openai: OpenAI 模型集成（Embedding + Chat）
+# - langchain-chroma: Chroma 向量数据库集成
+# - chromadb: 本地向量数据库，支持持久化存储
+# - pypdf: PDF 文档解析
+# - python-docx: Word 文档解析
+# - tiktoken: OpenAI token 分词器，用于精确按 token 分块
+# - python-dotenv: 环境变量管理
+
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.2.0
+chromadb>=0.5.0
+pypdf>=4.0.0
+python-docx>=1.0.0
+tiktoken>=0.7.0
+python-dotenv>=1.0.0
